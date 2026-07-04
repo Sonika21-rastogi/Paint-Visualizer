@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Paint Visualizer</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar will come here -->
+     <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-3" href="#">
+            🎨 PaintVista
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Visualizer</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Interior</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Exterior</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Texture</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="d-flex gap-2">
+
+                <button class="btn btn-outline-primary">
+                    Login
+                </button>
+
+                <button class="btn btn-primary">
+                    Register
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Side -->
+            <div class="col-lg-6">
+
+                <h1 class="display-4 fw-bold">
+                    Transform Your Home with
+                    <span class="text-primary">Perfect Colors</span>
+                </h1>
+
+                <p class="lead mt-4">
+                    Upload your home photo and preview hundreds of paint
+                    colors before making the final decision.
+                </p>
+
+                <div class="mt-4">
+
+                    <button class="btn btn-primary btn-lg me-3">
+                        Upload Image
+                    </button>
+
+                    <button class="btn btn-outline-dark btn-lg">
+                        Explore Colors
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="col-lg-6 text-center">
+
+                <img
+                    src="/images/image.png"
+                    class="img-fluid"
+                    alt="House">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Upload Section -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+                Upload Your House Image
+            </h2>
+
+            <p class="text-muted">
+                Choose your home photo and preview different paint colors.
+            </p>
+
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="upload-box">
+
+                    <i class="bi bi-cloud-arrow-up upload-icon"></i>
+
+                    <h4 class="mt-3">
+                        Drag & Drop Image
+                    </h4>
+
+                    <p>
+                        or
+                    </p>
+
+                    <input
+                        type="file"
+                        id="imageUpload"
+                        accept="image/*"
+                        hidden>
+
+                    <label
+                        for="imageUpload"
+                        class="btn btn-primary">
+
+                        Choose Image
+
+                    </label>
+
+                    <p class="small text-muted mt-3">
+
+                        JPG | PNG | JPEG
+
+                    </p>
+
+                    <div class="container my-5">
+<div class="container my-5">
+
+    <div class="text-center">
+
+    <div class="container my-5">
+
+    <!-- Selected Color -->
+    <h3 class="text-center mb-3">
+        Selected Color :
+        <span id="selectedColor">None</span>
+    </h3>
+
+    <div class="text-center">
+
+        <canvas
+            id="paintCanvas"
+            width="700"
+            height="450"
+            class="shadow rounded">
+        </canvas>
+
+    </div>
+
+</div>
+
+    </div>
+
+</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+    <!-- Color Palette -->
+
+<section class="container py-5">
+
+    <h2 class="text-center fw-bold mb-4">
+        Choose Paint Color
+    </h2>
+
+    <div class="d-flex justify-content-center flex-wrap gap-3">
+
+        <button class="color-btn" data-color="#ffffff" style="background:#ffffff"></button>
+
+        <button class="color-btn" data-color="#f8e7b2" style="background:#f8e7b2"></button>
+
+        <button class="color-btn" data-color="#4CAF50" style="background:#4CAF50"></button>
+
+        <button class="color-btn" data-color="#2196F3" style="background:#2196F3"></button>
+
+        <button class="color-btn" data-color="#ff9800" style="background:#ff9800"></button>
+
+        <button class="color-btn" data-color="#e91e63" style="background:#e91e63"></button>
+
+        <button class="color-btn" data-color="#9e9e9e" style="background:#9e9e9e"></button>
+
+    </div>
+
+</section>
+
+<!-- Paint Categories -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">
+            Explore Paint Categories
+        </h2>
+
+        <p class="text-muted">
+            Choose the perfect paint for your home.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="paint-card">
+
+                <i class="bi bi-house-door-fill"></i>
+
+                <h4>Interior Paint</h4>
+
+                <p>Luxury wall paints for beautiful interiors.</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="paint-card">
+
+                <i class="bi bi-brightness-high-fill"></i>
+
+                <h4>Exterior Paint</h4>
+
+                <p>Weather-resistant paints for outside walls.</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="paint-card">
+
+                <i class="bi bi-palette-fill"></i>
+
+                <h4>Texture Paint</h4>
+
+                <p>Designer texture finishes for modern homes.</p>
+
+            </div>
+
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="paint-card">
+
+                <i class="bi bi-droplet-fill"></i>
+
+                <h4>Waterproof</h4>
+
+                <p>Protect your walls from moisture and leakage.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Popular Colors -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">
+            Popular Paint Colors
+        </h2>
+
+        <p class="text-muted">
+            Click on a color to preview it on your uploaded image.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#FFFFFF">
+                <div class="color-circle" style="background:#FFFFFF;"></div>
+                <p>White</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#F5F5DC">
+                <div class="color-circle" style="background:#F5F5DC;"></div>
+                <p>Ivory</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#FFFDD0">
+                <div class="color-circle" style="background:#FFFDD0;"></div>
+                <p>Cream</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#87CEEB">
+                <div class="color-circle" style="background:#87CEEB;"></div>
+                <p>Sky Blue</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#808080">
+                <div class="color-circle" style="background:#808080;"></div>
+                <p>Grey</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+            <div class="paint-color" data-color="#556B2F">
+                <div class="color-circle" style="background:#556B2F;"></div>
+                <p>Olive</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/js/script.js"></script>
+
+</body>
+</html>

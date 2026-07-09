@@ -1,0 +1,89 @@
+[
+  {
+    "name": "Asian Paints",
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "code": "#4169E1"
+      },
+      {
+        "name": "Ivory",
+        "code": "#FFFFF0"
+      },
+      {
+        "name": "Mint Green",
+        "code": "#98FF98"
+      },
+      {
+        "name": "Peach",
+        "code": "#FFDAB9"
+      }
+    ]
+  },
+
+  {
+    "name": "Berger",
+    "colors": [
+      {
+        "name": "Crimson Red",
+        "code": "#DC143C"
+      },
+      {
+        "name": "Sky Blue",
+        "code": "#87CEEB"
+      },
+      {
+        "name": "Lemon Yellow",
+        "code": "#FFF44F"
+      },
+      {
+        "name": "Olive Green",
+        "code": "#808000"
+      }
+    ]
+  },
+
+  {
+    "name": "Nerolac",
+    "colors": [
+      {
+        "name": "Coral Pink",
+        "code": "#FF7F50"
+      },
+      {
+        "name": "Turquoise",
+        "code": "#40E0D0"
+      },
+      {
+        "name": "Lavender",
+        "code": "#E6E6FA"
+      },
+      {
+        "name": "Coffee Brown",
+        "code": "#6F4E37"
+      }
+    ]
+  },
+
+  {
+    "name": "Dulux",
+    "colors": [
+      {
+        "name": "Pure White",
+        "code": "#FFFFFF"
+      },
+      {
+        "name": "Steel Grey",
+        "code": "#708090"
+      },
+      {
+        "name": "Ocean Teal",
+        "code": "#008080"
+      },
+      {
+        "name": "Sunset Orange",
+        "code": "#FF8C00"
+      }
+    ]
+  }
+]

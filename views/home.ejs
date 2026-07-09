@@ -16,94 +16,126 @@
     <div class="main">
 
         <!-- Left Panel -->
-        <div class="left-panel">
+        <!-- Left Panel -->
+<!-- Left Panel -->
+<div class="left-panel">
 
-            
+    <h2>Select Paint Color</h2>
 
-            <h2>Select Paint Color</h2>
+    <!-- Company -->
+    <!-- Company -->
+<div class="company-section">
 
-            <div class="colors">
+    <h3>Select Paint Company</h3>
 
-                <div class="color red" data-color="#E53935"></div>
+    <select id="companySelect">
+        <option value="">Loading...</option>
+    </select>
 
-                <div class="color blue" data-color="#1E88E5"></div>
+</div>
 
-                <div class="color green" data-color="#43A047"></div>
-
-                <div class="color yellow" data-color="#FDD835"></div>
-
-                <div class="color purple" data-color="#8E24AA"></div>
-
-                <div class="color black" data-color="#424242"></div>
-
-                <div class="selected-section">
-
-                    <div class="custom-color">
-
-    <h3>Choose Custom Color</h3>
+<!-- Search -->
+<div class="search-section">
 
     <input
-        type="color"
-        id="colorPicker"
-        value="#E53935"
+        type="text"
+        id="searchColor"
+        placeholder="Search Paint Color..."
     >
 
 </div>
 
+    <!-- Dynamic Colors -->
+    <div class="colors" id="colorContainer"></div>
 
+    <!-- Custom Color -->
+    <div class="custom-color">
 
-    <h3>Selected Color</h3>
+        <h3>Choose Custom Color</h3>
 
-    <p id="selectedColor">None</p>
+        <input
+            type="color"
+            id="colorPicker"
+            value="#E53935"
+        >
 
-    <button id="resetBtn">Reset Color</button><div class="opacity-section">
+    </div>
 
-    <h3>Paint Opacity</h3>
+    <!-- Selected Color -->
+    <div class="selected-section">
 
-    <input
-        type="range"
-        id="opacitySlider"
-        min="0"
-        max="100"
-        value="35"
-    >
+        <h3>Selected Color</h3>
+
+        <div class="color-info">
 
     <p>
-        <span id="opacityValue">35</span>%
+        <strong>Company:</strong>
+        <span id="companyName">-</span>
     </p>
 
+    <p>
+        <strong>Color:</strong>
+        <span id="colorName">-</span>
+    </p>
+
+    <p>
+        <strong>Code:</strong>
+        <span id="colorCode">-</span>
+    </p>
+
+</div>
+
+        <button id="resetBtn">Reset Color</button>
+
+    </div>
+
+    <!-- Opacity -->
+    <div class="opacity-section">
+
+        <h3>Paint Opacity</h3>
+
+        <input
+            type="range"
+            id="opacitySlider"
+            min="0"
+            max="100"
+            value="35"
+        >
+
+        <p>
+            <span id="opacityValue">35</span>%
+        </p>
+
+    </div>
+
+    <!-- Upload -->
     <div class="upload-section">
 
-    <h3>Upload Room Image</h3>
+        <h3>Upload Room Image</h3>
 
-    <input
-        type="file"
-        id="imageUpload"
-        accept="image/*"
-    >
+        <input
+            type="file"
+            id="imageUpload"
+            accept="image/*"
+        >
 
-    <button id="downloadBtn">
-        
-    Download Image
-</button>
+        <button id="downloadBtn">
+            Download Image
+        </button>
 
-<div class="compare-buttons">
+        <div class="compare-buttons">
 
-    <button id="beforeBtn">Before</button>
+            <button id="beforeBtn">Before</button>
 
-    <button id="afterBtn">After</button>
-
-</div>
-
-</div>
-
-</div>
-
-
-</div>
-            </div>
+            <button id="afterBtn">After</button>
 
         </div>
+
+    </div>
+
+</div>
+
+
 
         <!-- Right Panel -->
 
@@ -136,17 +168,21 @@
 
 </div>
 
+<script src="/companies/asianpaints.js"></script>
+<script src="/companies/berger.js"></script>
+<script src="/companies/nerolac.js"></script>
+<script src="/companies/dulux.js"></script>
+
+<script src="/js/data.js"></script>
+
+<script src="/js/dataLoader.js"></script>
+
 <script src="/js/main.js"></script>
-
 <script src="/js/canvas.js"></script>
-
 <script src="/js/colors.js"></script>
-
+<script src="/js/company.js"></script>
 <script src="/js/compare.js"></script>
-
 <script src="/js/download.js"></script>
-
 <script src="/js/history.js"></script>
-
 </body>
 </html>

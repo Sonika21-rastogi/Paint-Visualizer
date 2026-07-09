@@ -27,15 +27,17 @@ colors.forEach(color => {
 
 if (colorPicker) {
 
-    colorPicker.addEventListener("input", () => {
+   colorPicker.addEventListener("input", () => {
 
-        currentColor = colorPicker.value;
+    currentColor = colorPicker.value;
 
-        selectedColor.textContent = currentColor;
+    companyName.textContent = "Custom";
+    colorName.textContent = "Custom Color";
+    colorCode.textContent = currentColor;
 
-        drawCanvas();
+    drawCanvas();
 
-    });
+});
 
 }
 
@@ -59,7 +61,9 @@ resetBtn.addEventListener("click", () => {
 
     currentColor = null;
 
-    selectedColor.textContent = "None";
+    companyName.textContent = "-";
+    colorName.textContent = "-";
+    colorCode.textContent = "-";
 
     if (colorPicker) {
         colorPicker.value = "#E53935";

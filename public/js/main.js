@@ -20,6 +20,10 @@ const originalCtx = originalCanvas.getContext("2d");
 const comparisonContainer = document.getElementById("comparisonContainer");
 const slider = document.getElementById("slider");
 
+const companyName = document.getElementById("companyName");
+const colorName = document.getElementById("colorName");
+const colorCode = document.getElementById("colorCode");
+
 let uploadedImage = new Image();
 let originalImage = null;
 let currentColor = null;
